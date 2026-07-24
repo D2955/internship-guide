@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard - EcoTrack Insights</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>EcoTrack Insights Dashboard</h1>
+
+  <div class="student-details">
+    <h3>Summer Internship Project</h3>
+    <p><strong>Student Name:</strong> Dhruv Yadav</p>
+    <p><strong>Roll Number:</strong> 2501010354</p>
+</div>
+
+  <div class="cards">
+    <div class="card">
+      <h3>Total Waste</h3>
+      <p id="totalWaste">0 kg</p>
+    </div>
+
+    <div class="card">
+      <h3>Recyclable Waste</h3>
+      <p id="recyclableWaste">0 kg</p>
+    </div>
+
+    <div class="card">
+      <h3>Non-Recyclable Waste</h3>
+      <p id="nonRecyclableWaste">0 kg</p>
+    </div>
+  </div>
+
+  <form id="wasteForm">
+    <input type="date" id="date" required>
+    <input type="text" id="location" placeholder="Location" required>
+
+    <select id="wasteType" required>
+      <option value="">Select Waste Type</option>
+      <option value="Plastic">Plastic</option>
+      <option value="Paper">Paper</option>
+      <option value="Metal">Metal</option>
+      <option value="Organic">Organic</option>
+      <option value="E-Waste">E-Waste</option>
+    </select>
+
+    <input type="number" id="weight" placeholder="Weight in KG" required>
+    <button type="submit">Add Record</button>
+  </form>
+
+  <h2>Waste Records</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Location</th>
+        <th>Waste Type</th>
+        <th>Weight</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="recordTable"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<form id="wasteForm">
+
+<input type="date" id="date" required>
+
+<input
+type="text"
+id="location"
+placeholder="Location"
+required>
+
+<select id="wasteType" required>
+
+<option value="">Select Waste Type</option>
+
+<option value="Plastic">Plastic</option>
+
+<option value="Paper">Paper</option>
+
+<option value="Metal">Metal</option>
+
+<option value="Organic">Organic</option>
+
+<option value="E-Waste">E-Waste</option>
+
+</select>
+
+<input
+type="number"
+id="weight"
+placeholder="Weight (kg)"
+required>
+
+<button type="submit">
+Add Record
+</button>
+
+</form>
